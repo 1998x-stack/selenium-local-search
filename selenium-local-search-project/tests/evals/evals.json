@@ -1,0 +1,91 @@
+[
+  {
+    "id": "eval-1",
+    "name": "提取页面基本信息",
+    "prompt": "请使用 selenium 工具访问 https://example.com 并提取页面的基本信息（标题、URL、页面大小）",
+    "expectations": [
+      "执行了 info 模式的命令",
+      "成功获取了页面标题",
+      "输出包含了 URL 和时间戳信息",
+      "没有出现错误信息"
+    ]
+  },
+  {
+    "id": "eval-2",
+    "name": "搜索页面元素（CSS选择器）",
+    "prompt": "请使用 selenium 工具从 https://example.com 中提取所有的 h1 标题，使用 CSS 选择器",
+    "expectations": [
+      "使用了 search 模式",
+      "使用了正确的 CSS 选择器 'h1'",
+      "成功提取了元素",
+      "结果包含了元素的文本内容"
+    ]
+  },
+  {
+    "id": "eval-3",
+    "name": "截取页面截图",
+    "prompt": "请使用 selenium 工具访问 https://example.com 并截取整个页面的截图，保存为 screenshot.png",
+    "expectations": [
+      "使用了 screenshot 模式",
+      "指定了输出文件路径",
+      "成功生成了截图文件",
+      "命令执行成功没有错误"
+    ]
+  },
+  {
+    "id": "eval-4",
+    "name": "使用XPath提取元素",
+    "prompt": "请使用 selenium 工具从 https://example.com 中使用 XPath 提取所有的 div 元素",
+    "expectations": [
+      "使用了 search 模式",
+      "指定了 xpath 作为选择器类型",
+      "使用了正确的 XPath 表达式",
+      "成功提取了元素"
+    ]
+  },
+  {
+    "id": "eval-5",
+    "name": "JSON格式输出",
+    "prompt": "请使用 selenium 工具从 https://example.com 中提取所有段落（p标签），并以 JSON 格式输出结果",
+    "expectations": [
+      "使用了 --json 参数",
+      "输出为有效的 JSON 格式",
+      "包含了元素的详细信息（text, tag, 等）",
+      "正确解析并展示了 JSON 结果"
+    ]
+  },
+  {
+    "id": "eval-6",
+    "name": "Firefox浏览器使用",
+    "prompt": "请使用 selenium 工具并指定 Firefox 浏览器访问 https://example.com，提取页面信息",
+    "expectations": [
+      "指定了 --browser firefox 参数",
+      "成功使用 Firefox 执行",
+      "获取了页面信息",
+      "没有浏览器相关错误"
+    ]
+  },
+  {
+    "id": "eval-7",
+    "name": "增加超时时间",
+    "prompt": "请使用 selenium 工具访问一个可能加载较慢的页面，设置超时时间为 20 秒",
+    "expectations": [
+      "使用了 --timeout 参数",
+      "设置了合理的超时时间（20秒或更多）",
+      "命令成功执行",
+      "正确处理了等待时间"
+    ]
+  },
+  {
+    "id": "eval-8",
+    "name": "保存结果到文件",
+    "prompt": "请使用 selenium 工具从 https://example.com 提取所有链接，并将结果保存到 links.json 文件中",
+    "expectations": [
+      "使用了 search 模式查找链接",
+      "指定了 --output 参数",
+      "使用了 --json 参数",
+      "成功创建了输出文件",
+      "文件包含了有效的 JSON 数据"
+    ]
+  }
+]
